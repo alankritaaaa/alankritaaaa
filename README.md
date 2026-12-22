@@ -6,6 +6,7 @@ Bioinformatics grad turned data person ~ I like turning messy data into decision
  
 - 🎓 M.Sc. Bioinformatics, Pondicherry University: thesis on AI-driven drug side effect prediction & smart substitution recommendation
 - 🔭 Recently built [Banking Support AI](https://github.com/alankritaaaa/Banking_Support_AI): BERT intent classifier (77 intents, 89.6% test accuracy), a QLoRA-tuned TinyLlama and a FAISS-based RAG pipeline, with confidence-based escalation and Streamlit demos
+  fine-tuning → RAG → agents → AWS, all in one banking bot
 - 🧪 Also built: fraud detection on 6.3M transactions (XGBoost/RF), drug risk prediction (R² = 0.81), LSTM spam filter, CNN digit classifier
 - 🏪 Past life: managed a Coca-Cola distributorship (350+ outlets, 100 SKUs), real-world ops data before I ever called it "data"
 - 🤝 Open to junior AI/ML and NLP roles, and happy to collab
